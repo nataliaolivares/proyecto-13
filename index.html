@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do App | Natalia Olivares Galicia - 5F</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📝</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>To do App</h1>
+    <small>Natalia Olivares Galicia - 5F</small>
+  </header>
+
+  <main class="container">
+    <form id="task-form" class="card form">
+      <input type="text" id="task-input" placeholder="Input task..." autocomplete="off">
+      <button type="submit" class="btn-add">Agregar tarea</button>
+    </form>
+
+    
+    <section id="task-list" class="task-list"></section>
+  </main>
+
+  <footer class="footer">
+    Crafted with ♥ by Natalia Olivares Galicia - 5F
+  </footer>
+
+  
+  <template id="task-template">
+    <article class="task">
+      <p class="task-text"></p>
+      <div class="actions">
+        <button type="button" class="btn-small btn-check" data-action="toggle">Check</button>
+        <button type="button" class="btn-small btn-delete" data-action="delete">Delete</button>
+      </div>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
